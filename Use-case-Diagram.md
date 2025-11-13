@@ -2,6 +2,7 @@
 This section outlines the key functionalities of our mood-adaptive to-do list application, showing how users interact with the system and how it intelligently adapts to their emotional state to promote sustainable productivity.
 
 **Feature 1: Mood-Based Task Filtering**
+
 Description: 
 The core functionality where users input their daily mode (Energetic/neutral/drained) and receive a personalized task list tailored to their emotional capacity. 
 
